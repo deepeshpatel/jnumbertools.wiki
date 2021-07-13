@@ -1,5 +1,4 @@
 
-# JNumberTools V1.0.0
 JNumberTools is the open source java-library of combinatorics and number-theory 
 
 **Currently Available Algorithms**
