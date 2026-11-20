@@ -6,10 +6,10 @@ The library is designed to support both conventional enumeration and direct acce
 
 **Current release: 4.1.0**
 
-- [GitHub Repository](https://github.com/deepeshpatel/jnumbertools)
-- [Maven Central](https://central.sonatype.com/artifact/io.github.deepeshpatel/jnumbertools)
-- [Release 4.1.0](https://github.com/deepeshpatel/jnumbertools/releases/tag/v4.1.0)
-- [Javadocs](https://javadoc.io/doc/io.github.deepeshpatel/jnumbertools/4.1.0)
+- [[GitHub Repository](https://github.com/deepeshpatel/jnumbertools)](https://github.com/deepeshpatel/jnumbertools)
+- [[Maven Central](https://central.sonatype.com/artifact/io.github.deepeshpatel/jnumbertools)](https://central.sonatype.com/artifact/io.github.deepeshpatel/jnumbertools)
+- [[Release 4.1.0](https://github.com/deepeshpatel/jnumbertools/releases/tag/v4.1.0)](https://github.com/deepeshpatel/jnumbertools/releases/tag/v4.1.0)
+- [[Javadocs](https://javadoc.io/doc/io.github.deepeshpatel/jnumbertools/4.1.0)](https://javadoc.io/doc/io.github.deepeshpatel/jnumbertools/4.1.0)
 
 ---
 
@@ -67,14 +67,14 @@ permutations.byRanks(List.of(BigInteger.ZERO, BigInteger.valueOf(50), BigInteger
 
 The following documentation is maintained in the main repository and corresponds to the 4.1.0 release.
 
-1. [Permutation Generators](https://github.com/deepeshpatel/jnumbertools/blob/v4.1.0/docs/permutations/README.md)
-2. [Derangement Generators](https://github.com/deepeshpatel/jnumbertools/blob/v4.1.0/docs/derangements/README.md)
-3. [Combination Generators](https://github.com/deepeshpatel/jnumbertools/blob/v4.1.0/docs/combinations/README.md)
-4. [Set and Subset Generators](https://github.com/deepeshpatel/jnumbertools/blob/v4.1.0/docs/sets/README.md)
-5. [Cartesian Product Generators](https://github.com/deepeshpatel/jnumbertools/blob/v4.1.0/docs/products/README.md)
-6. [Ranking Algorithms](https://github.com/deepeshpatel/jnumbertools/blob/v4.1.0/docs/ranking/README.md)
-7. [Number System Algorithms](https://github.com/deepeshpatel/jnumbertools/blob/v4.1.0/docs/numbersystem/README.md)
-8. [Mathematical Calculator](https://github.com/deepeshpatel/jnumbertools/blob/v4.1.0/docs/calculator/README.md)
+1. [[Permutation Generators](https://github.com/deepeshpatel/jnumbertools/blob/v4.1.0/docs/permutations/README.md)](https://github.com/deepeshpatel/jnumbertools/blob/v4.1.0/docs/permutations/README.md)
+2. [[Derangement Generators](https://github.com/deepeshpatel/jnumbertools/blob/v4.1.0/docs/derangements/README.md)](https://github.com/deepeshpatel/jnumbertools/blob/v4.1.0/docs/derangements/README.md)
+3. [[Combination Generators](https://github.com/deepeshpatel/jnumbertools/blob/v4.1.0/docs/combinations/README.md)](https://github.com/deepeshpatel/jnumbertools/blob/v4.1.0/docs/combinations/README.md)
+4. [[Set and Subset Generators](https://github.com/deepeshpatel/jnumbertools/blob/v4.1.0/docs/sets/README.md)](https://github.com/deepeshpatel/jnumbertools/blob/v4.1.0/docs/sets/README.md)
+5. [[Cartesian Product Generators](https://github.com/deepeshpatel/jnumbertools/blob/v4.1.0/docs/products/README.md)](https://github.com/deepeshpatel/jnumbertools/blob/v4.1.0/docs/products/README.md)
+6. [[Ranking Algorithms](https://github.com/deepeshpatel/jnumbertools/blob/v4.1.0/docs/ranking/README.md)](https://github.com/deepeshpatel/jnumbertools/blob/v4.1.0/docs/ranking/README.md)
+7. [[Number System Algorithms](https://github.com/deepeshpatel/jnumbertools/blob/v4.1.0/docs/numbersystem/README.md)](https://github.com/deepeshpatel/jnumbertools/blob/v4.1.0/docs/numbersystem/README.md)
+8. [[Mathematical Calculator](https://github.com/deepeshpatel/jnumbertools/blob/v4.1.0/docs/calculator/README.md)](https://github.com/deepeshpatel/jnumbertools/blob/v4.1.0/docs/calculator/README.md)
 
 New in 4.1.0: the Cartesian Product doc (#5) now also covers the conditional product — `conditionalProductOf(list)`, rules with `when(...).is(...).then(...).isOneOf(...)`, `anyOrder()`, and the `LexOrderStrategy` options (`PRUNED_BITSET`, `PRUNED_DFS`, `DP`, `ADAPTIVE`).
 
@@ -86,5 +86,5 @@ The library also separates the construction of a combinatorial problem from the 
 
 This Wiki page describes **JNumberTools 4.1.0**.
 
-For the latest source code, release information, and future development, visit the [GitHub repository](https://github.com/deepeshpatel/jnumbertools).
+For the latest source code, release information, and future development, visit the [[GitHub repository](https://github.com/deepeshpatel/jnumbertools)](https://github.com/deepeshpatel/jnumbertools).
 </content>
